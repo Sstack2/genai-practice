@@ -57,5 +57,6 @@ The revised prototype adds pantry inputs, package-based checkout estimates, prod
 [Read the draft AI-use disclosure](ai-use-disclosure.md)
 ## Demo Video
 [Watch the BendBites draft demo](https://drive.google.com/file/d/1yOM6uWgWkp6LNDRykzvlY86qy67xw0a2/view?usp=sharing)
-## Final Product Requirements Document
+## Final Product Requirements Documents
 [Read the final PRD](prd-final.md)
+[Implementation and Ethics Reflection](implementation-ethics.md)
