@@ -52,3 +52,7 @@ The approximate apple and banana weights still need verification against a docum
 The intended AI task is to suggest affordable meals using household size, budget, dietary preferences, and pantry information. Its intended output is a revised weekly menu with meal replacements, estimated shopping costs, and an explanation of the budget difference.
 The current prototype demonstrates this behavior through a curated alternative menu labeled “Simulated AI Suggestion.” Pantry subtraction, produce conversions, package rounding, and checkout comparisons are implemented calculations.
 Prices, package sizes, produce weights, and driving times are illustrative. My tests evaluated the simulated experience and displayed calculations. Live generative-model performance remains untested.
+
+## Final submission update
+
+I used ChatGPT to help format my final PRD and implementation and ethics reflection using my checkpoint materials and test results. ChatGPT also helped me aesthetically on my project slide for my one-minute pitch. I reviewed the documents against my prototype and test observations and edited them to reflect my own experience and judgment.
